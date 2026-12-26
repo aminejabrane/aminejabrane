@@ -1,4 +1,4 @@
-<img src="2 Hexdump@2x" width="100%" alt="nopamine, the security handle of Amine Jabrane, cybersecurity student and CTF player">
+<img src="banner.png" width="100%" alt="nopamine, the security handle of Amine Jabrane, cybersecurity student and CTF player">
 
 # Hi, I'm Amine
 
